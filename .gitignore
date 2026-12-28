@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.asv
+.venv/
+.DS_Store
+
+# Keep measurement files out of Git history.
+/data/*.mat
